@@ -1,0 +1,113 @@
+/* style.css */
+/* CSS Variables */
+:root {
+    --primary: #0d6efd;
+    --primary-600: #0a58ca;
+    --primary-700: #084298;
+    --bg: #ffffff;
+    --text: #212529;
+    --muted: #6c757d;
+    --surface: #f8f9fa;
+}
+
+/* Typography */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.5rem; }
+h3 { font-size: 1.75rem; }
+p { font-size: 1rem; }
+
+/* Bootstrap Overrides */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-600);
+    border-color: var(--primary-600);
+}
+
+.badge.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+.navbar {
+    background-color: var(--bg) !important;
+}
+
+.nav-link.active {
+    color: var(--primary) !important;
+    font-weight: 500;
+}
+
+/* Components */
+.card {
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-0.25rem);
+    opacity: 0.95;
+}
+
+.tag-chip {
+    cursor: pointer;
+    border-radius: 50rem;
+    padding: 0.25rem 0.75rem;
+    background-color: var(--surface);
+    color: var(--muted);
+    border: 1px solid var(--muted);
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.tag-chip.active {
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.card-img-top {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Accessibility */
+:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}
+
+/* Responsive Tweaks */
+@media (max-width: 576px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+}
+
+/* Back to Top */
+#back-to-top {
+    z-index: 1000;
+}
